@@ -32,8 +32,8 @@ system_context = """
 
 
 
-TOKEN = "8436547433:AAF5hRS8Gv0GMth-JS_vaAStnxd-D7pAmqY"
-genai.configure(api_key="AIzaSyDgTwRhzJfT3h3rbRD4_BL2Uqe8Sf-jfDE")
+TOKEN = "YOUR_API"
+genai.configure(api_key="YOUR_API")
 model = genai.GenerativeModel(
     "gemini-2.5-flash",
     system_instruction=system_context
@@ -234,4 +234,5 @@ def catch_all(message):
 
 
 print("Бот запущен!")
+
 bot.infinity_polling()
